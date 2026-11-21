@@ -3,7 +3,7 @@
 **CA1 – Data Exploration & Preparation (DEP) · BSc (Hons) 4th Year · CCT College Dublin**
 **Domain:** Energy · **Language:** R
 
-Author: *your name – student number*
+Author: odilio – 2024655*
 
 ---
 
